@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="th"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>สนามอนุกรม ก.พ.</title>
+<meta name="claude:search" content="Thai number-series practice quiz in the style of the ก.พ. civil service exam. Pick one of three levels, then answer 15 random four-choice questions with 2.5 minutes each, covering 8 series patterns, with a worked solution after every answer. Classroom look in dark and light green with black and white outlines, a chalkboard Fibonacci spiral, a day and night switch, a ring timer and a petal score chart. Also: แบบฝึกหัดอนุกรม, ข้อสอบ กพ, number sequence quiz.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Thai:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f3faf4,#0f2a20);--ink:light-dark(#111,#fff);--soft:light-dark(#45594e,#b9d3c4);--tint:light-dark(#fff,#173a2d);--mid:light-dark(#a9d8b8,#3f7a5f);--acc:light-dark(#14523a,#a9e3bf);--on:light-dark(#fff,#0f2a20);--pale:light-dark(#d5eedc,#22503e);--wall:light-dark(#cfead7,#16382b);--floor:light-dark(#8cc7a0,#0a1f17);--sky:light-dark(#fff,#08160f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Noto Sans","Noto Sans Thai",Thonburi,sans-serif;overflow-x:clip}
+main{max-width:1040px;margin:0 auto;padding:0 20px 64px}
+h1{font-size:clamp(36px,4.2vw,44px);line-height:1.2;margin:0;font-weight:600}h2{font-size:22px;line-height:1.4;margin:0;font-weight:600}p{margin:0}b{font-weight:600}
+button{font:inherit;color:inherit;cursor:pointer;min-height:48px;border-radius:10px;border:2px solid var(--ink);background:var(--tint);padding:8px 18px}
+button:focus-visible,summary:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+button.go{background:var(--acc);color:var(--on);font-weight:600;font-size:18px;min-height:56px}button:disabled{cursor:default}button.go:disabled{background:var(--pale);color:var(--soft);border-color:var(--mid)}
+header{display:flex;justify-content:space-between;align-items:center;padding:10px 0}#mode{display:flex;align-items:center;gap:8px;min-height:44px;font-size:15px;font-weight:500;padding:4px 14px}#mode svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+[hidden]{display:none!important}.scroll{overflow-x:auto}
+svg.ty{width:44px;height:44px;flex:none;fill:var(--acc);stroke:var(--acc);stroke-width:0}svg.ty .l{fill:none;stroke-width:2;stroke-linecap:round}svg.ty .m{fill:var(--mid)}svg.ty .ml{fill:none;stroke:var(--mid);stroke-width:2}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body><main><header><b>อนุกรม ก.พ.</b><button id="mode"></button></header>
+
+<style>
+#top{display:grid;gap:24px}:root:not(.nt) #moon,.nt #sun{display:none}#top+h2{border-top:2px solid var(--ink);padding-top:28px}#art{display:block;width:calc(100% + 40px);margin:0 -20px}
+#art .sp{fill:none;stroke:#fff;stroke-width:.2;stroke-linecap:round;stroke-dasharray:1;animation:dr 2.2s ease-out}@keyframes dr{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+#art text{font-weight:500;text-anchor:middle;dominant-baseline:central;fill:#fff}#art .k{stroke:var(--ink);stroke-width:.16;stroke-linejoin:round;stroke-linecap:round}
+#levels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:24px 0 10px}#levels button{padding:12px 4px;font-weight:500}#levels .on{background:var(--acc);color:var(--on)}
+#lvd{color:var(--soft);font-size:16px;min-height:1.6em}#start{width:100%;margin:18px 0 12px}#facts{color:var(--soft);font-size:15px}
+@media(min-width:800px){#top{grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:center;gap:48px;padding-top:20px}#art{order:2;width:100%;margin:0;border:2px solid var(--ink);border-radius:14px}}
+#types{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:minmax(0,1fr);gap:22px 28px}@media(min-width:560px){#types{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(min-width:900px){#types{grid-template-columns:repeat(4,minmax(0,1fr))}}#types li{display:flex;gap:16px;align-items:center;line-height:1.45}#types b{display:block;font-weight:500}#types span span{font-size:15px;color:var(--soft)}
+</style>
+<section id="home">
+<div id="top">
+<svg id="art" viewBox="0 0 30 20.5" role="img" aria-label="ห้องเรียนที่มีกระดานเขียววาดเกลียวฟีโบนัชชี นาฬิกา หน้าต่าง และโต๊ะเรียน">
+<rect width="30" height="20.5" fill="var(--wall)"/><rect y="16.4" width="30" height="4.1" fill="var(--floor)"/><path class="k" d="M0 16.4H30"/>
+<rect class="k" x="1.2" y="1.6" width="20" height="12.7" rx=".3" fill="var(--tint)"/><rect class="k" x="1.75" y="2.15" width="18.9" height="11.6" fill="#14523a"/>
+<svg x="2.1" y="2.4" width="18.2" height="11.1" viewBox="-.1 -.1 21.2 13.2"><g stroke="#fff" stroke-width=".07"><rect width="13" height="13" fill="#14523a"/><rect x="13" width="8" height="8" fill="#1f6b4d"/><rect x="16" y="8" width="5" height="5" fill="#33865f"/><rect x="13" y="10" width="3" height="3" fill="#1f6b4d"/><rect x="13" y="8" width="2" height="2" fill="#0c3626"/><rect x="15" y="8" width="1" height="1" fill="#33865f"/><rect x="15" y="9" width="1" height="1" fill="#a9d8b8"/></g>
+<path class="sp" pathLength="1" d="M15 10A1 1 0 0 0 16 9A1 1 0 0 0 15 8A2 2 0 0 0 13 10A3 3 0 0 0 16 13A5 5 0 0 0 21 8A8 8 0 0 0 13 0A13 13 0 0 0 0 13"/>
+<text x="8.4" y="9" font-size="3.4">13</text><text x="15.9" y="5.2" font-size="2.3">8</text><text x="17.8" y="9.8" font-size="1.6">5</text><text x="14.95" y="11.2" font-size="1.05">3</text><text x="14.3" y="9.4" font-size=".75">2</text></svg>
+<path class="k" d="M1 14.3H21.4V14.9H1Z" fill="var(--tint)"/><path class="k" d="M3 13.9h1.8v.4H3zM5.3 13.9h1.2v.4H5.3z" fill="#fff"/><rect class="k" x="16.6" y="13.45" width="2.6" height=".85" rx=".15" fill="#111"/><path d="M16.8 14h2.2" stroke="#a9d8b8" stroke-width=".3"/>
+<rect class="k" x="23" y="6.9" width="5.6" height="7.2" fill="var(--sky)"/><g id="sun"><circle class="k" cx="25.8" cy="9.6" r="1.1" fill="#a9d8b8"/><path class="k" d="M25.8 7.6v.3M25.8 11.3v.3M23.8 9.6h.3M27.5 9.6h.3M24.4 8.2l.2.2M27 10.8l.2.2M27.2 8.2l-.2.2M24.6 10.8l-.2.2"/></g><g id="moon"><path d="M26.3 8.3A1.6 1.6 0 1 0 27.4 10.6A1.35 1.35 0 0 1 26.3 8.3Z" fill="#fff"/><g fill="#a9e3bf"><circle cx="24" cy="8" r=".13"/><circle cx="27.8" cy="7.9" r=".13"/><circle cx="24.1" cy="12.9" r=".13"/><circle cx="27.6" cy="12.6" r=".1"/></g></g><path class="k" d="M23 11.9H28.6M25.8 11.9V14.1M22.6 14.1H29" fill="none"/>
+<circle class="k" cx="25.8" cy="4.1" r="1.75" fill="var(--tint)"/><path class="k" d="M25.8 4.1V2.9M25.8 4.1l.9.5" fill="none"/>
+<g transform="translate(1.6 0)"><path class="k" d="M1.1 18v2.5M6.1 18v2.5" fill="none"/><path class="k" d="M0 17.2H7.2L6.9 18.2H.3Z" fill="var(--tint)"/><path class="k" d="M1 17.2v-.5h2.2v.5zM1.2 16.7v-.45h1.7v.45z" fill="#33865f"/></g><g transform="translate(11.4 0)"><path class="k" d="M1.1 18v2.5M6.1 18v2.5" fill="none"/><path class="k" d="M0 17.2H7.2L6.9 18.2H.3Z" fill="var(--tint)"/><path class="k" d="M3.8 17.2v-.5h2.2v.5zM4.0 16.7v-.45h1.7v.45z" fill="#33865f"/></g><g transform="translate(21.2 0)"><path class="k" d="M1.1 18v2.5M6.1 18v2.5" fill="none"/><path class="k" d="M0 17.2H7.2L6.9 18.2H.3Z" fill="var(--tint)"/><path class="k" d="M1.6 17.2v-.5h2.2v.5zM1.8 16.7v-.45h1.7v.45z" fill="#33865f"/></g></svg>
+<div><h1>สนามอนุกรม ก.พ.</h1>
+<p style="margin-top:8px;color:var(--soft)">15 ข้อ 8 รูปแบบ สุ่มใหม่ทุกชุด</p>
+<div id="levels" role="group" aria-label="เลือกระดับ"></div><p id="lvd"></p>
+<button class="go" id="start">เริ่มทำ</button>
+<p id="facts">ข้อละ 2 นาที 30 วินาที เฉลยขึ้นเมื่อส่งคำตอบหรือหมดเวลา <span id="best"></span></p></div>
+</div>
+<h2 style="margin-top:56px">รูปแบบที่จะเจอ</h2><ol id="types"></ol>
+</section>
+
+<style>
+#quiz,#end{max-width:680px;margin:0 auto}
+#bar{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:16px 0 14px}#bar button{justify-self:end;background:none;border:0;color:var(--soft);font-size:16px;padding:4px 0 4px 10px}#lv{color:var(--soft);font-size:16px}
+#ring{position:relative;width:92px;height:92px;display:grid;place-items:center}#ring svg{position:absolute;inset:0;transform:rotate(-90deg);fill:none;stroke-width:5;stroke:var(--pale)}#ring .f{stroke:var(--acc);stroke-linecap:round;stroke-dasharray:1 1}
+#clock{position:relative;font-size:24px;font-weight:600;font-variant-numeric:tabular-nums}#clock.low{color:var(--acc)}#ring:has(.low){background:var(--pale);border-radius:50%}
+#sheet{display:grid;grid-template-columns:repeat(15,minmax(0,1fr));gap:4px}#sheet i{height:6px;border-radius:3px;background:var(--pale)}#sheet .now{background:var(--ink)}#sheet .y{background:var(--acc)}#sheet .n{background:var(--mid)}
+#qh{margin-top:32px;display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center;justify-content:space-between}#qh span{display:flex;align-items:center;gap:8px;color:var(--acc);font-weight:500;font-size:16px}#qh svg.ty{width:30px;height:30px}
+.seq{display:flex;flex-wrap:wrap;gap:14px clamp(16px,3.6vw,30px);align-items:center;font-size:clamp(27px,6vw,40px);font-weight:500;line-height:1.2;margin:22px 0 34px;font-variant-numeric:tabular-nums}
+.seq u{text-decoration:none;border:2px dashed var(--ink);color:var(--acc);border-radius:10px;min-width:1.7em;text-align:center;padding:4px 10px}
+.fr{display:inline-grid;text-align:center;line-height:1.2;vertical-align:middle}.fr span:first-child{border-bottom:2px solid currentColor;padding:0 4px}
+svg.pic{width:60px;height:60px;display:block}
+#seq{background:#14523a;color:#fff;border:3px solid var(--ink);outline:1px solid var(--bg);outline-offset:-4px;border-radius:10px;padding:26px 20px;margin:14px 0 16px;min-height:130px}#seq u{border-color:#fff;color:#a9e3bf}
+#choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}#choices button{display:flex;align-items:center;gap:14px;min-height:72px;font-size:23px;font-weight:500;text-align:left;color:var(--ink);flex-wrap:wrap}.bub{font-size:15px;font-weight:400;color:var(--soft)}
+#choices .on{background:var(--ink);color:var(--bg)}#choices .on .bub,#choices .key .bub{color:inherit}#choices .key{background:var(--acc);color:var(--on)}#choices em{font-style:normal;font-size:14px}
+#send,#next{width:100%;margin-top:14px}
+#sol{margin-top:34px}#verdict{outline:0;font-size:26px;line-height:1.4;font-weight:600}#verdict.ok{color:var(--acc)}
+.ex{margin-top:10px}.ex .h{display:flex;align-items:center;gap:10px}.ex .h svg{width:32px;height:32px}.ex p{margin-top:6px}.ex .g{display:grid;row-gap:8px;font-size:15px;font-weight:500;text-align:center;margin:18px 0;align-items:center;line-height:1.3}.ex .g span{white-space:nowrap}.ex .g .d{color:var(--soft)}.ex .g .hi{color:var(--acc);font-weight:600}.ex .g svg{width:36px;height:36px;margin:auto}
+</style>
+<section id="quiz" hidden>
+<div id="bar"><span id="lv"></span><div id="ring"><svg viewBox="0 0 92 92" aria-hidden="true"><circle cx="46" cy="46" r="42"/><circle class="f" id="arc" cx="46" cy="46" r="42" pathLength="1"/></svg><span id="clock" role="timer">2:30</span></div><button id="quit">ออก</button></div>
+<div id="sheet" aria-hidden="true"></div>
+<div id="qh"></div><div class="seq" id="seq"></div><div id="choices" role="group" aria-label="ตัวเลือก"></div>
+<button class="go" id="send" disabled>ส่งคำตอบ</button>
+<div id="sol" hidden><p id="verdict" role="status" tabindex="-1"></p><div class="ex" id="ex"></div><button class="go" id="next">ข้อต่อไป</button></div>
+</section>
+
+<style>
+#end{text-align:center;padding-top:36px}#flower{width:min(300px,80vw);display:block;margin:12px auto}#flower ellipse{fill:var(--tint);stroke:var(--ink);stroke-width:1.5}#flower .y{fill:var(--acc)}#flower text{fill:var(--ink);text-anchor:middle;font-weight:600}
+#et{color:var(--soft)}#by{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px 8px;margin:36px 0}#by div{display:grid;justify-items:center;gap:4px;font-size:14px;line-height:1.35}#by b{font-size:17px}
+@media(max-width:520px){#by{grid-template-columns:repeat(2,minmax(0,1fr))}}
+#acts{display:grid;gap:10px}#rev{text-align:left;margin-top:12px}
+details{border-top:2px solid var(--ink)}summary{cursor:pointer;padding:14px 0;min-height:48px}details .seq{font-size:23px;margin:4px 0 10px;gap:8px 16px}details svg.pic{width:42px;height:42px}details .ex{padding-bottom:20px}
+</style>
+<section id="end" hidden><h2 id="eh"></h2><div id="score"></div><p id="et"></p><div id="by"></div>
+<div id="acts"><button class="go" id="again">ทำชุดใหม่</button><button id="copy">คัดลอกคะแนนไปท้าเพื่อน</button><button id="back">เปลี่ยนระดับ</button></div>
+<h2 style="margin-top:56px">ทบทวนทุกข้อ</h2><div id="rev"></div></section>
+</main>
+<script>{
+/*GEN*/
+const ri=(a,b)=>a+Math.floor(Math.random()*(b-a+1)),pick=a=>a[ri(0,a.length-1)],shuf=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=ri(0,i);[a[i],a[j]]=[a[j],a[i]]}return a};
+const sg=n=>n<0?'−'+(-n):'+'+n,nm=n=>String(n).replace('-','−');
+const TY=[['แบบสะสม/ห่วง','เอาตัวหน้ามารวมกันเป็นตัวถัดไป'],['แบบชั้น','หาผลต่างลงไปทีละชั้น'],['แบบซ้อน/ข้าม','สองหรือสามชุดสลับตำแหน่งกัน'],['แบบกั้นห้อง','แบ่งเป็นห้อง แต่ละห้องใช้สูตรเดียวกัน'],['แบบผสม','ผลต่างเป็นชั้น แล้วชั้นนั้นเป็นห่วง'],['แบบเศษส่วน','ดูเศษกับส่วนแยกกัน หรือทำส่วนให้เท่า'],['แบบมีนัยสำคัญ','จำนวนเฉพาะ กำลังสอง กำลังสาม'],['แบบพิเศษ','ตัวอักษรและรูปภาพ']];
+const PR=[];for(let i=2;PR.length<60;i++)if(PR.every(p=>i%p))PR.push(i);
+const diff=x=>x.slice(1).map((v,i)=>v-x[i]),same=x=>x.every(v=>v===x[0]);
+const rec=(x,n,f)=>{x=[...x];while(x.length<n)x.push(f(x,x.length));return x},bld=(s,d)=>d.reduce((x,v)=>[...x,x[x.length-1]+v],[s]),ar=(s,d,n)=>Array.from({length:n},(_,i)=>s+d*i),geo=(s,r,n)=>Array.from({length:n},(_,i)=>s*r**i),two=(s,d,e,n)=>bld(s,ar(d,e,n-1));
+const fib=(a,b,n)=>rec([a,b],n,x=>x.at(-1)+x.at(-2)),tri=(a,b,c,n)=>rec([a,b,c],n,x=>x.at(-1)+x.at(-2)+x.at(-3));
+// กฎง่ายอื่นที่อาจให้คำตอบต่างออกไป ใช้คัดโจทย์กำกวมทิ้ง
+const alts=s=>{const o=[],n=s.length,l=s[n-1],d=diff(s),e=diff(d),f=diff(e);
+if(n>2&&same(d))o.push(l+d[0]);if(n>3&&same(e))o.push(l+d.at(-1)+e[0]);if(n>4&&same(f))o.push(l+d.at(-1)+e.at(-1)+f[0]);
+if(n>2&&s.every((v,i)=>!i||v*s[0]===s[i-1]*s[1]))o.push(l*s[1]/s[0]);
+if(n>3&&d.every((v,i)=>!i||v*d[0]===d[i-1]*d[1]))o.push(l+d.at(-1)*d[1]/d[0]);
+const k=s.slice(2).map((v,i)=>v-s[i]-s[i+1]);if(n>3&&same(k))o.push(l+s[n-2]+k[0]);
+const m=s.slice(3).map((v,i)=>v-s[i]-s[i+1]-s[i+2]);if(n>4&&same(m))o.push(l+s[n-2]+s[n-3]+m[0]);return o};
+// ตารางเฉลย: แถวละ [คอลัมน์,ค่า,เน้น]
+const pyr=(x,dep)=>{const rows=[x.map((v,i)=>[2*i,nm(v),i===x.length-1])];let d=x;for(let k=1;k<=dep;k++){d=diff(d);rows.push(d.map((v,i)=>[2*i+k,sg(v),i===d.length-1]))}return{n:x.length,rows}};
+const ops=(x,o)=>({n:x.length,rows:[x.map((v,i)=>[2*i,nm(v),i===x.length-1]),o.map((v,i)=>[2*i+1,v,i===o.length-1])]});
+const near=a=>{const m=Math.max(3,Math.min(14,Math.round(Math.abs(a)*.12)));return shuf(ar(1,1,m)).flatMap(d=>shuf([a+d,a-d]))};
+const num=(x,slip,t,g,amb=true)=>{const s=x.slice(0,-1),a=x.at(-1);if(x.some(v=>!Number.isInteger(v)||Math.abs(v)>9999)||same(s))return null;if(amb&&(new Set(s).size<s.length-1||alts(s).some(v=>v!==a)))return null;
+const w=[];for(const v of[...shuf(slip).slice(0,2),...near(a)])if(w.length<3&&Number.isInteger(v)&&v!==a&&!w.includes(v)&&(a<0||v>=0))w.push(v);
+return{s:s.map(nm),a:nm(a),w:w.map(nm),t,g}};
+const loop=(x,f,rule)=>{const t=[rule];for(let i=x.length-3;i<x.length;i++)t.push(f(x,i)+' = '+nm(x[i]));return t};
+const L=(x,i=1)=>x.at(-1-i);
+const sum=(x,sl,rule,f)=>num(x,[L(x)*2,L(x)+L(x,3),L(x)*2-L(x,2),...(sl||[])],loop(x,f,rule));
+const lay=(x,dep,t)=>{const d=diff(x),e=diff(d);return num(x,[L(x)+d.at(-2),L(x)+d.at(-1)+e.at(-1),L(x)+d.at(-2)+e.at(-2)],t,pyr(x,dep))};
+const weave=(S,n,t)=>{const k=S.length,x=Array.from({length:n},(_,i)=>S[i%k][Math.floor(i/k)]);if(x.some(v=>v<1))return null;const a=x.at(-1),q=(n-1)%k;
+const r=num(x,[S[(q+1)%k][Math.ceil(n/k)],a+x.at(-1-k)-x.at(-1-2*k),L(x)+a-x.at(-1-k)],t,{n,z:1,rows:S.map((_,j)=>x.map((v,i)=>[2*i,nm(v),i===n-1]).filter((_,i)=>i%k===j))},false);return r&&alts(x.slice(0,-1)).length?null:r};
+const sd=(s,d)=>`เริ่ม ${s} เปลี่ยนทีละ ${sg(d)}`;
+// ห้อง
+const F3=[];for(let m=1;m<4;m++)for(let n=-3;n<4;n++)if(n)for(let k=-5;k<6;k++)F3.push([(a,b)=>m*a+n*b+k,(m>1?m+'×':'')+'ตัวแรก '+(n<0?'− ':'+ ')+(Math.abs(n)>1?Math.abs(n)+'×':'')+'ตัวที่สอง'+(k?' '+sg(k):''),[m,n,k]]);
+for(let k=-5;k<6;k++)F3.push([(a,b)=>a*b+k,'ตัวแรก × ตัวที่สอง'+(k?' '+sg(k):''),['x',k]]);
+F3.push([(a,b)=>a*a+b,'ตัวแรกยกกำลังสอง + ตัวที่สอง',['q']],[(a,b)=>a*a-b,'ตัวแรกยกกำลังสอง − ตัวที่สอง',['q']],[(a,b)=>a*b+a,'ตัวแรก × ตัวที่สอง + ตัวแรก',['q']],[(a,b)=>a*b-b,'ตัวแรก × ตัวที่สอง − ตัวที่สอง',['q']],[(a,b)=>a*a+b*b,'ผลบวกของกำลังสองทั้งสองตัว',['q']]);
+const F4=[[(a,b,c)=>a+b+c,'สามตัวแรกบวกกัน'],[(a,b,c)=>a*b-c,'ตัวที่ 1 × ตัวที่ 2 − ตัวที่ 3'],[(a,b,c)=>a*b+c,'ตัวที่ 1 × ตัวที่ 2 + ตัวที่ 3'],[(a,b,c)=>(a+b)*c,'(ตัวที่ 1 + ตัวที่ 2) × ตัวที่ 3'],[(a,b,c)=>a*c+b,'ตัวที่ 1 × ตัวที่ 3 + ตัวที่ 2'],[(a,b,c)=>a*c-b,'ตัวที่ 1 × ตัวที่ 3 − ตัวที่ 2'],[(a,b,c)=>a+b-c,'ตัวที่ 1 + ตัวที่ 2 − ตัวที่ 3'],[(a,b,c)=>b*c+a,'ตัวที่ 2 × ตัวที่ 3 + ตัวที่ 1']];
+const room=(F,f,sz,cnt,hi)=>{const R=[];for(let i=0;i<cnt;i++){const a=shuf(ar(2,1,hi-1)).slice(0,sz-1);a.push(f[0](...a));if(a.at(-1)<1)return null;R.push(a)}
+const x=R.flat(),l=R.at(-1),a=x.at(-1);if(F.some(h=>R.slice(0,-1).every(r=>h[0](...r)===r.at(-1))&&h[0](...l)!==a))return null;
+return num(x,[pick(F)[0](...l),l[0]+l[1],l[0]*l[1]].filter(v=>v>0),[`กั้นห้องละ ${sz} ตัว ตัวสุดท้ายของห้อง = ${f[1]}`,...R.map((r,i)=>`ห้องที่ ${i+1}: ( ${r.slice(0,-1).join('  ')} ) ได้ ${r.at(-1)}`)],null,false)};
+const f3=p=>F3.filter(f=>p(f[2]));
+// เศษส่วน
+const gcd=(a,b)=>b?gcd(b,a%b):a,red=(n,d)=>{const g=gcd(n,d);return d===g?String(n/g):n/g+'/'+d/g},val=s=>{const[p,q=1]=s.split('/');return p/q};
+const frq=(s,sl,t)=>{const a=s.at(-1),w=[],ok=v=>v>0&&isFinite(v);const[p,q=1]=a.split('/').map(Number),all=[a];
+const r=a.includes('/')&&gcd(p,q)===1,mk=(n,d)=>r?red(n,d):n+'/'+d;
+for(const v of[...shuf(sl).slice(0,2),...shuf([mk(p+1,q),mk(p,q+1),mk(p+2,q),mk(p,q+2),mk(p+1,q+1),mk(p+2,q+3),mk(p,q+3),mk(p+3,q+1)])])if(w.length<3&&ok(val(v))&&all.every(u=>Math.abs(val(u)-val(v))>1e-9)){w.push(v);all.push(v)}
+if(new Set(s).size<s.length||s.some(v=>v.length>9))return null;return{s:s.slice(0,-1),a,w,t,g:{n:s.length,rows:[s.map((v,i)=>[2*i,v,i===s.length-1])]}}};
+const nd=(N,D,t)=>frq(N.map((n,i)=>n+'/'+D[i]),[D.at(-1)+'/'+N.at(-1),N.at(-1)+'/'+(2*D.at(-2)-D.at(-3)+1),(N.at(-1)+1)+'/'+D.at(-1)],[...t,`เศษ: ${N.join(', ')}`,`ส่วน: ${D.join(', ')}`]);
+const step=(dn,lo,hi)=>{const k=pick(dn),p=ri(1,k),r=ri(1,k-1);if(gcd(r,k)>1)return null;const n=ar(p,r,6);return frq(n.map(v=>red(v,k)),[red(n[5]+1,k),red(n[5]-1,k),red(n[5]+r,k)],[`ทำส่วนให้เท่ากันเป็น ${k}: ${n.map(v=>v+'/'+k).join(', ')}`,`จะเห็นว่าบวกทีละ ${r}/${k}`,...(gcd(n[5],k)>1?[`ตัวสุดท้าย ${n[5]}/${k} ทำเป็นเศษส่วนอย่างต่ำได้ ${red(n[5],k)}`]:[])])};
+// นัยสำคัญ
+const sig=(x,t,o)=>num(x,[2*L(x)-L(x,2),x.at(-1)+ri(1,3),x.at(-1)-ri(1,3)],[t,...o],null,false);
+const pw=(m,e,k,n)=>{const b=ar(m,1,n),x=b.map(v=>v**e+k);return sig(x,`จำนวนเรียงกันยกกำลัง${e===2?'สอง':'สาม'}${k?' แล้ว '+sg(k):''}`,b.slice(-3).map(v=>`${v}${e===2?'²':'³'}${k?' '+sg(k):''} = ${v**e+k}`))};
+// ตัวอักษรและรูป
+const AZ='ABCDEFGHIJKLMNOPQRSTUVWXYZ',TH='จฉชซฌญฎฏฐฑฒณดตถทธนบปผฝพฟภมยรลวศษสหฬอฮ';
+const tok=(s,w,t,g)=>{const a=s.at(-1);w=[...new Set(shuf(w))].filter(v=>v&&v!==a&&!v.includes('undefined')).slice(0,3);return w.length<3?null:{s:s.slice(0,-1),a,w,t,g:g||{n:s.length,rows:[s.map((v,i)=>[2*i,v,i===s.length-1])]}}};
+const abc=(A,p,t,ly)=>{if(p.some(v=>v<0||v>=A.length))return null;const e=p.at(-1),d=diff(p);return tok(p.map(i=>A[i]),[-3,-2,-1,1,2,3].map(k=>A[e+k]),[t],{n:p.length,rows:[p.map((v,i)=>[2*i,A[v],i===p.length-1]),...(ly===false?[]:[d.map((v,i)=>[2*i+1,sg(v),i===d.length-1])])]})};
+const m8=v=>((v%8)+8)%8,clk=m=>{m=((m%720)+720)%720;return`k:${Math.floor(m/60)||12}:${m%60}`};
+const G=[
+[[()=>sum(fib(ri(1,9),ri(2,14),7),0,'นำสองตัวติดกันมาบวกกัน ได้ตัวถัดไป',(x,i)=>`${x[i-2]} + ${x[i-1]}`),
+()=>{const k=ri(1,3);return sum(rec([ri(1,8),ri(2,10)],7,x=>x.at(-1)+x.at(-2)+k),[0],`สองตัวติดกันบวกกัน แล้วบวกเพิ่มอีก ${k}`,(x,i)=>`${x[i-2]} + ${x[i-1]} + ${k}`)},
+()=>sum(rec([ri(1,9),ri(1,9),ri(1,9)],7,x=>x.reduce((a,b)=>a+b)),0,'ตั้งแต่ตัวที่ 4 เอาทุกตัวข้างหน้ามาสะสมรวมกัน',(x,i)=>x.slice(0,i).join(' + '))],
+[()=>sum(tri(ri(1,7),ri(1,9),ri(1,9),8),0,'นำสามตัวติดกันมาบวกกัน ได้ตัวถัดไป',(x,i)=>`${x[i-3]} + ${x[i-2]} + ${x[i-1]}`),
+()=>{const k=pick([-6,-5,-4,4,5,6,7,8]);return sum(rec([ri(8,15),ri(9,18)],7,x=>x.at(-1)+x.at(-2)+k),0,`สองตัวติดกันบวกกัน แล้ว ${sg(k)}`,(x,i)=>`${x[i-2]} + ${x[i-1]} ${sg(k)}`)},
+()=>sum(rec([ri(1,6),ri(1,9)],7,x=>x.at(-1)+2*x.at(-2)),0,'2 เท่าของตัวหน้า บวกตัวหลัง ได้ตัวถัดไป',(x,i)=>`(2 × ${x[i-2]}) + ${x[i-1]}`),
+()=>sum(rec([ri(15,260)],7,x=>x.at(-1)+[...String(x.at(-1))].reduce((a,b)=>a+ +b,0)),0,'บวกสะสมด้วยผลรวมเลขโดดของตัวมันเอง',(x,i)=>`${x[i-1]} + (${[...String(x[i-1])].join(' + ')})`)],
+[()=>{const k=ri(1,4);const x=rec([ri(2,4),ri(3,5)],6,x=>x.at(-1)*x.at(-2)-k);return x[2]<=x[1]?null:sum(x,[x[4]*x[3],x[4]*x[3]+k],`สองตัวติดกันคูณกัน แล้วลบ ${k}`,(x,i)=>`(${x[i-2]} × ${x[i-1]}) − ${k}`)},
+()=>{const k=pick([-5,-4,-3,-2,2,3,4,5]);return sum(rec([ri(3,8),ri(3,9),ri(3,9)],8,x=>x.at(-1)+x.at(-2)+x.at(-3)+k),0,`สามตัวติดกันบวกกัน แล้ว ${sg(k)}`,(x,i)=>`${x[i-3]} + ${x[i-2]} + ${x[i-1]} ${sg(k)}`)},
+()=>sum(rec([ri(1,7),ri(1,7)],7,x=>2*x.at(-1)+x.at(-2)),0,'ตัวหน้า บวก 2 เท่าของตัวหลัง ได้ตัวถัดไป',(x,i)=>`${x[i-2]} + (2 × ${x[i-1]})`),
+()=>{const k=ri(1,6);return sum(rec([ri(2,7),ri(2,7)],7,x=>2*x.at(-2)+x.at(-1)-k),0,`2 เท่าของตัวหน้า บวกตัวหลัง แล้วลบ ${k}`,(x,i)=>`(2 × ${x[i-2]}) + ${x[i-1]} − ${k}`)}]],
+[[()=>lay(two(ri(1,40),ri(1,8),ri(1,6),6),2,['ผลต่างเพิ่มขึ้นทีละเท่า ๆ กัน']),
+()=>lay(two(ri(90,160),-ri(1,6),-ri(1,4),6),2,['ตัวเลขลดลง โดยลบมากขึ้นทีละเท่า ๆ กัน']),
+()=>lay(bld(ri(1,30),geo(ri(1,5),2,5)),1,['ผลต่างเพิ่มเป็น 2 เท่าทุกครั้ง'])],
+[()=>lay(bld(ri(1,20),two(ri(1,6),ri(1,4),ri(1,4),6)),3,['หาผลต่าง 3 ชั้น ชั้นที่ 3 คงที่']),
+()=>lay(bld(ri(1,40),geo(ri(1,4),3,5)),1,['ผลต่างคูณ 3 ทุกครั้ง']),
+()=>{const m=ri(1,2),x=rec([ri(2,9)],6,(x,i)=>x.at(-1)*(i-1+m));return num(x,[L(x)*(m+3),L(x)*(m+5),L(x)*2],['ตัวคูณเพิ่มขึ้นทีละ 1'],ops(x,ar(m,1,5).map(v=>'×'+v)))},
+()=>lay(two(ri(5,40),ri(12,20),-ri(3,5),7),2,['ผลต่างลดลงทีละเท่า ๆ กัน จนเปลี่ยนจากบวกเป็นลบ'])],
+[()=>lay(bld(ri(1,20),bld(ri(1,7),geo(ri(1,4),2,5))),2,['หาผลต่าง 2 ชั้น ชั้นที่ 2 คูณ 2 ทุกครั้ง']),
+()=>lay(bld(ri(20,70),geo(pick([1,2,3,-1,-2,-3]),-2,6)),1,['ผลต่างคูณด้วย −2 จึงสลับเครื่องหมายบวกกับลบ']),
+()=>{const k=ri(1,4),x=rec([ri(2,9)],6,(x,i)=>x.at(-1)*2+k+i-1);return num(x,[L(x)*2,L(x)*2+k+3,L(x)*2+k+5],['คูณ 2 แล้วบวกเพิ่มขึ้นทีละ 1'],ops(x,ar(k,1,5).map(v=>'×2+'+v)))},
+()=>lay(bld(ri(1,20),bld(ri(1,5),two(ri(1,3),ri(1,3),ri(1,3),6))),4,['หาผลต่าง 4 ชั้น ชั้นที่ 4 คงที่'])]],
+[[()=>{const a=ri(2,15),d=ri(2,7),b=ri(40,70),e=-ri(2,8);return weave([ar(a,d,6),ar(b,e,6)],8,['แยกเป็น 2 ชุด ตัวเว้นตัว','ชุดที่ 1 '+sd(a,d),'ชุดที่ 2 '+sd(b,e)])},
+()=>{const a=ri(1,5),b=ri(10,40),e=ri(3,9);return weave([geo(a,2,6),ar(b,e,6)],9,['แยกเป็น 2 ชุด ตัวเว้นตัว','ชุดที่ 1 คูณ 2 ทุกครั้ง','ชุดที่ 2 '+sd(b,e)])},
+()=>{const a=ri(2,20),d=ri(2,9),b=ri(2,20),e=ri(2,9);return d===e?null:weave([ar(a,d,6),ar(b,e,6)],8,['แยกเป็น 2 ชุด ตัวเว้นตัว','ชุดที่ 1 '+sd(a,d),'ชุดที่ 2 '+sd(b,e)])}],
+[()=>{const d=ri(1,6),e=ri(1,5),b=ri(60,95),f=-ri(3,9);return weave([two(ri(1,20),d,e,6),ar(b,f,6)],9,['แยกเป็น 2 ชุด ตัวเว้นตัว',`ชุดที่ 1 บวก ${ar(d,e,4).join(', ')}`,'ชุดที่ 2 '+sd(b,f)])},
+()=>{const r=ri(2,3),b=ri(5,30),e=ri(4,11);return weave([ar(b,e,6),geo(ri(1,5),r,6)],10,['แยกเป็น 2 ชุด ตัวเว้นตัว','ชุดที่ 1 '+sd(b,e),`ชุดที่ 2 คูณ ${r} ทุกครั้ง`])},
+()=>{const s=ri(3,15),r=ri(1,8),d=ri(2,6);return weave([geo(r,2,6).map(v=>v*16).map((v,i)=>v/4**i),ar(s,d,6)],9,['แยกเป็น 2 ชุด ตัวเว้นตัว','ชุดที่ 1 หาร 2 ทุกครั้ง','ชุดที่ 2 '+sd(s,d)])}],
+[()=>{const d=ri(1,6),e=ri(2,5),f=ri(1,6),h=ri(2,5);return weave([two(ri(1,20),d,e,6),two(ri(90,130),-f,-h,6)],10,['แยกเป็น 2 ชุด ตัวเว้นตัว',`ชุดที่ 1 บวก ${ar(d,e,4).join(', ')}`,`ชุดที่ 2 ลบ ${ar(f,h,4).join(', ')}`])},
+()=>{const a=ri(2,20),b=ri(30,50),c=ri(60,99),d=ri(2,8),e=ri(2,9),f=-ri(3,9);return weave([ar(a,d,5),ar(b,e,5),ar(c,f,5)],12,['แยกเป็น 3 ชุด เว้นทีละ 2 ตัว','ชุดที่ 1 '+sd(a,d),'ชุดที่ 2 '+sd(b,e),'ชุดที่ 3 '+sd(c,f)])},
+()=>{const d=ri(1,5),e=ri(2,5);return weave([fib(ri(1,6),ri(2,8),7),two(ri(5,30),d,e,6)],11,['แยกเป็น 2 ชุด ตัวเว้นตัว','ชุดที่ 1 เป็นห่วง สองตัวติดกันบวกกันได้ตัวถัดไป',`ชุดที่ 2 บวก ${ar(d,e,4).join(', ')}`])}]],
+[[()=>room(F3,pick(f3(z=>z[0]===1&&z[1]===1&&!z[2])),3,3,15),()=>room(F3,pick(f3(z=>z[0]==='x'&&!z[1])),3,3,11),()=>room(F3,pick(f3(z=>z[0]===1&&z[1]===-1&&!z[2])),3,3,30)],
+[()=>room(F3,pick(f3(z=>z[0]==='x'&&z[1])),3,4,11),()=>room(F3,pick(f3(z=>z[0]===2&&Math.abs(z[1])===1&&!z[2])),3,4,15),()=>room(F3,pick(f3(z=>z[0]===1&&z[1]===1&&z[2])),3,4,20)],
+[()=>room(F3,pick(f3(z=>z[0]==='q')),3,4,10),()=>room(F4,pick(F4.slice(1)),4,3,9),()=>room(F3,pick(f3(z=>[2,3].includes(z[0])&&[2,3,-2].includes(z[1])&&!z[2])),3,4,14)]],
+[[()=>lay(bld(ri(1,30),fib(ri(1,4),ri(2,7),6)),1,['ชั้นที่ 1 หาผลต่าง','ผลต่างเป็นแบบห่วง: สองตัวติดกันบวกกันได้ตัวถัดไป']),
+()=>{const x=bld(ri(100,190),fib(ri(1,4),ri(2,5),6).map(v=>-v));return x.some(v=>v<1)?null:lay(x,1,['ชั้นที่ 1 หาผลต่าง ตัวเลขลดลง','ตัวที่ลบเป็นแบบห่วง: สองตัวติดกันบวกกันได้ตัวถัดไป'])}],
+[()=>lay(bld(ri(1,30),tri(ri(1,4),ri(1,5),ri(2,6),7)),1,['ชั้นที่ 1 หาผลต่าง','ผลต่างเป็นแบบห่วง 3 ตัว: สามตัวติดกันบวกกันได้ตัวถัดไป']),
+()=>{const k=ri(1,3),h=ri(1,3);return sum(rec([ri(1,8),ri(2,9)],7,(x,i)=>x.at(-1)+x.at(-2)+k+h*(i-2)),0,`สองตัวติดกันบวกกัน (ห่วง) แล้วบวกเพิ่มเป็นชั้น ${ar(k,h,5).join(', ')}`,(x,i)=>`${x[i-2]} + ${x[i-1]} + ${k+h*(i-2)}`)},
+()=>{const k=ri(1,3);return lay(bld(ri(1,30),rec([ri(1,5),ri(1,6)],7,x=>x.at(-1)+x.at(-2)+k)),1,['ชั้นที่ 1 หาผลต่าง',`ผลต่างเป็นแบบห่วง: สองตัวติดกันบวกกัน แล้วบวก ${k}`])}],
+[()=>lay(bld(ri(1,20),bld(ri(1,7),fib(ri(1,4),ri(1,5),6))),2,['หาผลต่าง 2 ชั้น','ชั้นที่ 2 เป็นแบบห่วง: สองตัวติดกันบวกกันได้ตัวถัดไป']),
+()=>lay(bld(ri(40,90),fib(ri(1,4),ri(2,6),7).map((v,i)=>i%2?-v:v)),1,['ชั้นที่ 1 หาผลต่าง เครื่องหมายบวกสลับลบ','ไม่คิดเครื่องหมาย ผลต่างเป็นแบบห่วง: สองตัวติดกันบวกกันได้ตัวถัดไป']),
+()=>lay(bld(ri(1,30),rec([ri(1,4),ri(1,5)],7,x=>x.at(-1)+2*x.at(-2))),1,['ชั้นที่ 1 หาผลต่าง','ผลต่างเป็นแบบห่วง: 2 เท่าของตัวหน้า บวกตัวหลัง ได้ตัวถัดไป'])]],
+[[()=>{const a=ri(1,3),b=ri(2,5);return nd(ar(ri(1,7),a,6),ar(ri(8,20),b,6),[`เศษบวกทีละ ${a} ส่วนบวกทีละ ${b}`])},
+()=>{const a=ri(1,4);return nd(ar(ri(1,9),a,6),geo(ri(2,7),2,6),[`เศษบวกทีละ ${a} ส่วนคูณ 2 ทุกครั้ง`])},
+()=>{const a=ri(1,4),b=ri(2,5);return nd(ar(ri(1,9),a,6),ar(ri(40,60),-b,6),[`เศษบวกทีละ ${a} ส่วนลบทีละ ${b}`])}],
+[()=>{const a=ri(2,6),d=ri(1,4),e=ri(1,4);return nd(ar(ri(1,9),a,6),two(ri(3,12),d,e,6),[`เศษบวกทีละ ${a}`,`ส่วนบวก ${ar(d,e,5).join(', ')}`])},
+()=>step([4,6,8]),
+()=>nd(fib(ri(1,4),ri(2,5),6),geo(ri(2,5),pick([2,3]),6),['เศษเป็นแบบห่วง สองตัวติดกันบวกกันได้ตัวถัดไป','ส่วนคูณด้วยจำนวนเดิมทุกครั้ง'])],
+[()=>{let n=ri(1,4),d=ri(2,7);const N=[n],D=[d];if(n===d)return null;for(let i=0;i<4;i++){n+=d;d+=n;N.push(n);D.push(d)}return nd(N,D,['เศษใหม่ = เศษเดิม + ส่วนเดิม','ส่วนใหม่ = เศษใหม่ + ส่วนเดิม'])},
+()=>step([10,12,15,18,20]),
+()=>{const[p,q]=pick([[2,3],[3,2],[3,4],[1,2],[1,3]]),a=ri(1,9),b=ri(1,9);const s=ar(0,1,6).map(i=>red(a*p**i,b*q**i)),l=s[5];return frq(s,[red(a*p**5,b*q**4),red(a*p**4,b*q**5),red(a*p**6,b*q**6)],[`คูณด้วย ${p}/${q} ทุกครั้ง แล้วทำเป็นเศษส่วนอย่างต่ำ`,`${s[4]} × ${p}/${q} = ${l}`])},
+()=>{const m=ri(1,6),a=ri(1,9),b=ri(2,5);const D=ar(m,1,6).map(v=>v*(v+1));return nd(ar(a,b,6),D,[`เศษบวกทีละ ${b}`,`ส่วนเป็นจำนวนเรียงกันคูณกัน: ${ar(m,1,6).map(v=>v+'×'+(v+1)).join(', ')}`])}]],
+[[()=>pw(ri(2,14),2,0,6),()=>{const i=ri(0,18),x=PR.slice(i,i+7);return sig(x,'จำนวนเฉพาะเรียงกัน (มีแค่ 1 กับตัวมันเองที่หารลงตัว)',[x.join(', ')])},()=>pw(ri(1,6),3,0,6),
+()=>{const i=ri(0,14),x=PR.slice(i,i+12).filter((_,j)=>j%2===0);return sig(x,'จำนวนเฉพาะ เว้นทีละ 1 ตัว',['จำนวนเฉพาะที่เกี่ยวข้อง: '+PR.slice(i,i+11).join(', ')])}],
+[()=>pw(ri(2,11),2,pick([-3,-2,-1,1,2,3,4,5]),6),()=>pw(ri(1,6),3,pick([-1,1,2,3,-2,4]),6),
+()=>{const i=ri(0,5),p=PR.slice(i,i+6);return sig(p.map(v=>v*v),'จำนวนเฉพาะยกกำลังสอง',p.slice(-3).map(v=>`${v}² = ${v*v}`))},
+()=>{const i=ri(0,6),p=PR.slice(i,i+6);return lay(bld(ri(2,40),p),1,['ผลต่างเป็นจำนวนเฉพาะเรียงกัน'])},
+()=>{const i=ri(0,3),p=ar(1+i,1,5).map(v=>v*v);return lay(bld(ri(2,40),p),1,['ผลต่างเป็นกำลังสองของจำนวนเรียงกัน'])}],
+[()=>{const k=ri(1,4),m=ri(2,9),x=ar(m,1,7).map((v,i)=>v*v+(i%2?-k:k));return sig(x,`กำลังสองของจำนวนเรียงกัน สลับ +${k} กับ −${k}`,[4,5,6].map(i=>`${m+i}² ${i%2?'−':'+'} ${k} = ${x[i]}`))},
+()=>{const i=ri(0,7),p=PR.slice(i,i+7);return sig(ar(0,1,6).map(j=>p[j]*p[j+1]),'จำนวนเฉพาะที่ติดกันคูณกัน',[3,4,5].map(j=>`${p[j]} × ${p[j+1]} = ${p[j]*p[j+1]}`))},
+()=>{const i=ri(0,5),k=pick([-4,-3,-2,2,3,4]),p=PR.slice(i,i+6);return sig(p.map(v=>v*v+k),`จำนวนเฉพาะยกกำลังสอง แล้ว ${sg(k)}`,p.slice(-3).map(v=>`${v}² ${sg(k)} = ${v*v+k}`))},
+()=>{const m=ri(1,5),s=pick([1,-1]),b=ar(m,1,6);return sig(b.map(v=>v**3+s*v),`n³ ${s>0?'+':'−'} n โดย n เรียงกัน`,b.slice(-3).map(v=>`${v}³ ${s>0?'+':'−'} ${v} = ${v**3+s*v}`))},
+()=>{const i=ri(0,8),m=ri(1,4),p=PR.slice(i,i+6);return sig(p.map((v,j)=>v*(m+j)),'จำนวนเฉพาะเรียงกัน คูณจำนวนนับเรียงกัน',[3,4,5].map(j=>`${p[j]} × ${m+j} = ${p[j]*(m+j)}`))}]],
+[[()=>{const d=pick([2,3,4,-2,-3]);return abc(AZ,ar(d>0?ri(0,7):ri(15,25),d,6),`ตัวอักษรขยับทีละ ${Math.abs(d)} ตำแหน่ง${d<0?' ถอยหลัง':''}`)},
+()=>{const a=ri(0,7),d=pick([1,2,3,5,6,7]);const A=ar(a,d,6).map(v=>'a:'+m8(v)*45);return tok(A,[1,2,3,4,5,6,7].map(k=>'a:'+m8(a+d*5+k)*45),[d<5?`ลูกศรหมุนตามเข็มนาฬิกาครั้งละ ${d*45} องศา`:`ลูกศรหมุนทวนเข็มนาฬิกาครั้งละ ${(8-d)*45} องศา`])},
+()=>{const n=ri(3,5),f=ri(0,1),z=i=>(f+i)%2;return tok(ar(0,1,5).map(i=>`p:${n+i}:${z(i)}:0`),[`p:${n+4}:${1-z(4)}:0`,`p:${n+5}:${z(4)}:0`,`p:${n+3}:${z(4)}:0`,`p:${n+5}:${1-z(4)}:0`],['จำนวนเหลี่ยมเพิ่มทีละ 1',`สีทึบสลับกับโปร่ง รูปต่อไปจึงเป็น ${n+4} เหลี่ยมแบบ${z(4)?'ทึบ':'โปร่ง'}`])},
+()=>{const s=ri(0,11)*60,d=pick([1,2,3,4,5])*60;return tok(ar(s,d,5).map(clk),[60,-60,120,-120,180].map(k=>clk(s+4*d+k)),[`เข็มสั้นเดินหน้าครั้งละ ${d/60} ชั่วโมง`])}],
+[()=>{const d=ri(1,2);return abc(AZ,two(ri(0,8),d,1,6),'ระยะห่างเพิ่มขึ้นทีละ 1 ตำแหน่ง')},
+()=>{const d=pick([2,3,4,5]);return abc(TH,ar(ri(0,14),d,5),`พยัญชนะไทยขยับทีละ ${d} ตัว`)},
+()=>{const a=ri(0,9),d=ri(1,3),n=ri(1,6),r=pick([2,3]);const i=a+d*4,v=n*r**4;return tok(ar(0,1,5).map(j=>AZ[a+d*j]+n*r**j),[AZ[i+1]+v,AZ[i-1]+v,AZ[i]+(v+r),AZ[i]+n*r**3*(r+1),AZ[i+1]+(v-r)],[`ตัวอักษรขยับทีละ ${d} ตำแหน่ง`,`ตัวเลขคูณ ${r} ทุกครั้ง`])},
+()=>{const s=ri(0,143)*5,d=pick([35,40,50,55,70,75,80,95]);return tok(ar(s,d,5).map(clk),[5,-5,10,-10,60,-60,30].map(k=>clk(s+4*d+k)),[`เวลาเดินหน้าครั้งละ ${d} นาที`])},
+()=>{const n=ri(7,8),p=ri(1,2);return tok(ar(0,1,5).map(i=>`p:${n-i}:0:${p+i}`),[`p:${n-4}:0:${p+3}`,`p:${n-4}:0:${p+5}`,`p:${n-3}:0:${p+4}`,`p:${n-3}:0:${p+5}`,`p:${n-3}:0:${p+3}`],['จำนวนเหลี่ยมลดทีละ 1',`จุดข้างในเพิ่มทีละ 1 รูปต่อไปจึงเป็น ${n-4} เหลี่ยมมี ${p+4} จุด`])}],
+[()=>{const a=ri(0,6),d=ri(2,4),b=ri(18,25),e=-ri(2,4),p=ar(0,1,9).map(i=>i%2?b+e*(i>>1):a+d*(i/2));return abc(AZ,p,`แยก 2 ชุดตัวเว้นตัว ชุดที่ 1 เริ่ม ${AZ[a]} เดินหน้าทีละ ${d} ชุดที่ 2 เริ่ม ${AZ[b]} ถอยหลังทีละ ${-e}`,false)},
+()=>{const a=ri(0,5),d=ri(1,3),e=ri(1,3),b=ri(16,25);if(b-4*e<1)return null;const f=i=>AZ[a+d*i]+AZ[b-e*i];return tok(ar(0,1,5).map(f),[AZ[a+d*4+1]+AZ[b-e*4],AZ[a+d*4]+AZ[b-e*4+1],AZ[a+d*4]+AZ[b-e*4-1],AZ[a+d*4+1]+AZ[b-e*4-1]],[`ตัวหน้าเดินหน้าทีละ ${d} ตำแหน่ง`,`ตัวหลังถอยหลังทีละ ${e} ตำแหน่ง`])},
+()=>{const s=pick([1,2,3,-1,-2]),u=pick([-1,-2,-3,1,2]),i=ri(0,7),j=ri(0,7);if(s===u)return null;const c=ar(0,1,6).map(k=>[m8(i+s*k),m8(j+u*k)]);if(c.some(v=>v[0]===v[1]))return null;const[x,y]=c[5],w=[];for(let k=1;k<8;k++){if(m8(x+k)!==y)w.push(`g:${m8(x+k)}:${y}`);if(m8(y+k)!==x)w.push(`g:${x}:${m8(y+k)}`)}const z=v=>v>0?`ตามเข็มนาฬิกาทีละ ${v} ช่อง`:`ทวนเข็มนาฬิกาทีละ ${-v} ช่อง`;return tok(c.map(v=>'g:'+v.join(':')),w,['ช่องทึบเดินรอบกรอบ'+z(s),'วงกลมเดินรอบกรอบ'+z(u)])},
+()=>{const a=ri(1,4),d=ri(1,4),e=ri(1,3),n=ri(0,7);const N=two(a,d,e,5),f=i=>AZ[n+[0,1,3,6,10][i]];return tok(N.map((v,i)=>f(i)+v),[f(4)+(N[4]+1),f(4)+(N[4]-e),AZ[n+9]+N[4],AZ[n+11]+N[4],AZ[n+9]+(N[4]-1)],['ตัวอักษรขยับ 1, 2, 3, 4 ตำแหน่ง',`ตัวเลขบวก ${ar(d,e,4).join(', ')}`])}]]];
+const sigOf=q=>q.ty+'|'+q.s.join(',');
+function gen(ty,lv,used,seen){let last;for(let i=0;i<900;i++){const fs=G[ty][lv],v=ri(0,fs.length-1);if(used.has(ty+'-'+v))continue;const q=fs[v]();if(!q||q.w.length<3)continue;q.ty=ty;last=q;if(seen.has(sigOf(q))&&i<800)continue;used.add(ty+'-'+v);q.c=shuf([q.a,...q.w]);q.k=q.c.indexOf(q.a);delete q.w;return q}return last&&(last.c=shuf([last.a,...last.w]),last.k=last.c.indexOf(last.a),last)}
+function paper(lv,seen){const t=ar(0,1,8),used=new Set();return shuf([...t,...shuf(t).slice(0,7)]).map(x=>{const q=gen(x,lv,used,seen);seen.add(sigOf(q));return q})}
+/*END*/
+
+const $=i=>document.getElementById(i),T=150,LV=[['ง่าย','กฎชั้นเดียว บอกรูปแบบให้ก่อนทำ'],['ปานกลาง','ใกล้เคียงข้อสอบจริง ไม่บอกรูปแบบ'],['ยาก','กฎซ้อนหลายชั้น ไม่บอกรูปแบบ']];
+const get=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},put=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
+const D=(a,c='')=>a.map(([x,y,r=4])=>`<circle cx="${x}" cy="${y}" r="${r}" class="${c}"/>`).join(''),IC=[
+D([[7,32],[22,32]],'m')+D([[38,32,5]])+'<path class="l" d="M7 24C12 8 32 8 38 23M22 25C25 18 33 18 37 24"/>',
+D([[6,10],[17,10],[28,10],[39,10]],'m')+D([[11.5,22],[22.5,22],[33.5,22]],'m')+D([[17,34],[28,34]]),
+'<path class="l" d="M6 14H38"/><path class="ml" d="M12 31H42"/>'+D([[6,14],[22,14],[38,14]])+D([[14,31],[30,31]],'m'),
+'<rect class="l" x="2" y="12" width="18" height="21" rx="4"/><rect class="l" x="24" y="12" width="18" height="21" rx="4"/>'+D([[7.5,18,2.5],[14.5,18,2.5],[29.5,18,2.5],[36.5,18,2.5]],'m')+D([[11,27,3],[33,27,3]]),
+D([[6,8],[17,8],[28,8],[39,8]],'m')+D([[11.5,21],[22.5,21],[33.5,21,5]])+'<path class="l" d="M11.5 28q5.5 10 11 0q5.5 11 11 1"/>',
+D([[22,10,6]])+'<path class="l" d="M8 22H36"/>'+D([[15,34,6],[29,34,6]],'m'),
+'<rect class="m" x="4" y="4" width="36" height="36" rx="4"/><rect x="4" y="22" width="18" height="18" rx="3"/><path class="l" d="M28 12h6v6"/>',
+'<path class="m" d="M12 4 22 21H2Z"/><circle cx="33" cy="13" r="8"/><rect class="m" x="25" y="26" width="15" height="15" rx="2"/><path class="l" d="M5 41 12 26 19 41M8 36H16"/>'],ic=k=>`<svg class="ty" viewBox="0 0 44 44" aria-hidden="true">${IC[k]}</svg>`;
+const root=document.documentElement,mq=matchMedia('(prefers-color-scheme:dark)');const night=()=>(root.dataset.theme||(mq.matches?'dark':'light'))==='dark';
+const look=()=>{const n=night();root.classList.toggle('nt',n);$('mode').innerHTML=(n?'<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6 7 7M17 17l1.4 1.4M18.4 5.6 17 7M7 17l-1.4 1.4"/></svg>กลางวัน':'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14A8.5 8.5 0 1 1 10 4a7 7 0 0 0 10 10Z"/></svg>กลางคืน')};
+const th=get('ank-theme',null);if(th)root.dataset.theme=th;look();mq.addEventListener('change',look);const tob=new MutationObserver(look);tob.observe(root,{attributeFilter:['data-theme']});
+$('mode').onclick=()=>{const t=night()?'light':'dark';root.dataset.theme=t;put('ank-theme',t)};
+let S={v:'home',lv:get('ank-lv',0)},arm=0;
+const poly=(n,r)=>Array.from({length:n},(_,i)=>{const a=(i/n)*2*Math.PI-Math.PI/2+(n%2?0:Math.PI/n);return(32+r*Math.cos(a)).toFixed(1)+','+(32+r*Math.sin(a)).toFixed(1)}).join(' ');
+function pic(s){const[k,...p]=s.split(':').map((v,i)=>i?+v:v),o=(l,b)=>`<svg class="pic" viewBox="0 0 64 64" role="img" aria-label="${l}" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">${b}</svg>`;
+if(k==='a')return o('ลูกศรหมุน '+p[0]+' องศา',`<g transform="rotate(${p[0]} 32 32)"><path d="M32 56V10M19 23 32 9l13 14" stroke-width="5"/></g>`);
+if(k==='p'){const[n,f,d]=p;return o(`รูป ${n} เหลี่ยม${f?'ทึบ':''}${d?' มี '+d+' จุด':''}`,`<polygon points="${poly(n,28)}" ${f?'fill="currentColor"':''}/>`+Array.from({length:d},(_,i)=>{const a=i/d*2*Math.PI-Math.PI/2,r=d>1?(n===3?8:11):0;return`<circle cx="${32+r*Math.cos(a)}" cy="${(n===3?36:32)+r*Math.sin(a)}" r="2.6" fill="currentColor" stroke="none"/>`}).join(''))}
+if(k==='k'){const[h,m]=p;return o(`นาฬิกา ${h}:${String(m).padStart(2,'0')}`,`<circle cx="32" cy="32" r="29"/>`+Array.from({length:12},(_,i)=>`<path d="M32 ${i%3?6:5}v${i%3?1:4}" stroke-width="2" transform="rotate(${i*30} 32 32)"/>`).join('')+`<path d="M32 32V19" stroke-width="5" transform="rotate(${h*30+m/2} 32 32)"/><path d="M32 32V11" stroke-width="2.5" transform="rotate(${m*6} 32 32)"/>`)}
+const W=[[0,0],[1,0],[2,0],[2,1],[2,2],[1,2],[0,2],[0,1]],[a,b]=p;return o(`ตาราง ช่องทึบตำแหน่ง ${a+1} วงกลมตำแหน่ง ${b+1}`,`<path d="M4 4h56v56H4zM22.7 4v56M41.3 4v56M4 22.7h56M4 41.3h56" stroke-width="2"/><rect x="${4+W[a][0]*18.65}" y="${4+W[a][1]*18.65}" width="18.7" height="18.7" fill="currentColor" stroke="none"/><circle cx="${13.3+W[b][0]*18.65}" cy="${13.3+W[b][1]*18.65}" r="5.5"/>`)}
+const tk=s=>/^[apkg]:/.test(s)?pic(s):/^\d+\/\d+$/.test(s)?`<span class="fr" role="img" aria-label="${s.replace('/',' ส่วน ')}"><span>${s.split('/')[0]}</span><span>${s.split('/')[1]}</span></span>`:`<span>${s}</span>`;
+const grid=g=>g?`<div class="scroll"><div class="g" style="min-width:${g.z?0:g.n*42}px;max-width:${g.n*82}px;grid-template-columns:repeat(${2*g.n},minmax(0,1fr))">${g.rows.map((r,i)=>r.map(([c,v,h])=>`<span class="${h?'hi':i?'d':''}" style="grid-row:${i+1};grid-column:${c+1}/span 2">${tk(v)}</span>`).join('')).join('')}</div></div>`:'';
+const exh=q=>`<p class="h">${ic(q.ty)}<b>${TY[q.ty][0]}</b></p>${q.t.map(t=>`<p>${t}</p>`).join('')}${grid(q.g)}`;
+const mmss=s=>Math.floor(s/60)+':'+String(s%60).padStart(2,'0');
+function draw(){for(const v of['home','quiz','end'])$(v).hidden=S.v!==v;
+if(S.v==='home'){$('levels').innerHTML=LV.map((l,i)=>`<button data-i="${i}" id="lv${i}" class="${i===S.lv?'on':''}" aria-pressed="${i===S.lv}">${l[0]}</button>`).join('');$('lvd').textContent=LV[S.lv][1];const b=get('ank-best',{})[S.lv];$('best').textContent=b==null?'':`คะแนนดีที่สุดระดับนี้ ${b}/15`}
+if(S.v==='quiz'){const q=S.q[S.i],r=S.r[S.i],done=!!r,sel=done?r.p:S.sel;
+$('lv').textContent=`ข้อ ${S.i+1} จาก 15`;$('sheet').innerHTML=S.q.map((z,i)=>`<i class="${S.r[i]?(S.r[i].p===z.k?'y':'n'):i===S.i?'now':''}"></i>`).join('');
+$('qh').innerHTML=`<h2 style="margin:0">${q.ty===7?'ตัวถัดไปคืออะไร':'จำนวนถัดไปคือเท่าใด'}</h2>${S.lv===0&&!done?`<span>${ic(q.ty)}${TY[q.ty][0]}</span>`:''}`;
+$('seq').innerHTML=q.s.map(tk).join('')+'<u>?</u>';
+$('choices').innerHTML=q.c.map((c,i)=>`<button data-i="${i}" id="c${i}" ${done?'disabled':''} aria-pressed="${sel===i}" class="${sel===i?'on':''} ${done&&q.k===i?'key':''}"><span class="bub">${i+1}</span>${tk(c)}${done&&q.k===i?'<em>คำตอบที่ถูก</em>':done&&sel===i?'<em class="x">ที่คุณตอบ</em>':''}</button>`).join('');
+$('send').hidden=done;$('send').disabled=S.sel==null;$('sol').hidden=!done;
+if(done){const ok=r.p===q.k;$('verdict').className=ok?'ok':'no';$('verdict').textContent=(r.late?'หมดเวลา ':'')+(ok?'ถูกต้อง':r.p==null?`ยังไม่ได้ตอบ คำตอบคือข้อ ${q.k+1}`:`ยังไม่ถูก คำตอบคือข้อ ${q.k+1}`);$('ex').innerHTML=exh(q);$('next').textContent=S.i===14?'ดูคะแนนรวม':'ข้อต่อไป'}tick()}
+if(S.v==='end'){const n=S.r.filter((r,i)=>r.p===S.q[i].k).length,t=S.r.reduce((a,r)=>a+r.t,0);
+$('eh').textContent='คะแนนระดับ'+LV[S.lv][0];$('score').innerHTML=`<svg id="flower" viewBox="0 0 200 200" role="img" aria-label="${n} จาก 15 คะแนน">${S.r.map((r,i)=>`<ellipse cx="100" cy="32" rx="10.5" ry="28" transform="rotate(${i*24} 100 100)" class="${r.p===S.q[i].k?'y':''}"/>`).join('')}<text x="100" y="109" font-size="44">${n}</text><text x="100" y="127" font-size="13" style="font-weight:400">จาก 15</text></svg>`;$('et').textContent=`ใช้เวลาคิด ${Math.floor(t/60)} นาที ${t%60} วินาที เฉลี่ยข้อละ ${Math.round(t/15)} วินาที`;
+$('by').innerHTML=TY.map((y,k)=>{const z=S.q.map((q,i)=>q.ty===k?+(S.r[i].p===q.k):-1).filter(v=>v>=0).sort((a,b)=>b-a);return`<div>${ic(k)}<span>${y[0]}</span><b>${z.reduce((a,b)=>a+b,0)}/${z.length}</b></div>`}).join('');
+$('rev').innerHTML=S.q.map((q,i)=>`<details><summary><b>ข้อ ${i+1}</b> ${TY[q.ty][0]} ${S.r[i].p===q.k?'ถูก':S.r[i].p==null?'ไม่ได้ตอบ':'ผิด'}</summary><div class="seq">${q.s.map(tk).join('')}<span style="color:var(--acc)">${tk(q.a)}</span></div>${S.r[i].p!=null&&S.r[i].p!==q.k?`<div class="seq" style="font-size:18px"><span>คุณตอบ</span>${tk(q.c[S.r[i].p])}</div>`:''}<div class="ex">${exh(q)}</div></details>`).join('')}}
+function tick(){if(S.v!=='quiz')return;const r=S.r[S.i],l=r?T-r.t:Math.max(0,Math.ceil((S.end-Date.now())/1000));$('clock').textContent=mmss(l);const w=l<=20;$('clock').className=w?'low':'';$('arc').style.strokeDashoffset=1-l/T;$('arc').style.opacity=l?1:0;if(!r&&l<=0)submit(true)}
+function submit(late){if(S.v!=='quiz'||S.r[S.i]||(!late&&S.sel==null))return;const t=Math.min(T,Math.max(0,T-Math.ceil((S.end-Date.now())/1000)));S.r[S.i]={p:S.sel??null,late,t};draw();$('verdict').focus({preventScroll:true});$('sol').scrollIntoView({block:'nearest',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}
+function ask(i){S.i=i;S.sel=null;S.end=Date.now()+T*1000;draw();scrollTo(0,0)}
+function begin(){const seen=new Set(get('ank-seen',[]));const q=paper(S.lv,seen);put('ank-seen',[...seen].slice(-3000));S={v:'quiz',lv:S.lv,q,r:[],i:0};ask(0)}
+function home(){S={v:'home',lv:S.lv};draw();scrollTo(0,0)}
+$('types').innerHTML=TY.map((t,i)=>`<li>${ic(i)}<span><b>${t[0]}</b><span>${t[1]}</span></span></li>`).join('');
+$('levels').onclick=e=>{const b=e.target.closest('button');if(b){S.lv=+b.dataset.i;put('ank-lv',S.lv);draw();$('lv'+S.lv).focus()}};
+$('choices').onclick=e=>{const b=e.target.closest('button');if(b&&!S.r[S.i]){S.sel=+b.dataset.i;draw();$('c'+S.sel).focus()}};
+$('start').onclick=$('again').onclick=begin;$('back').onclick=home;$('send').onclick=()=>submit(false);
+$('next').onclick=()=>{if(S.i<14)return ask(S.i+1);S.v='end';const n=S.r.filter((r,i)=>r.p===S.q[i].k).length,b=get('ank-best',{});b[S.lv]=Math.max(b[S.lv]??0,n);put('ank-best',b);draw();scrollTo(0,0)};
+$('quit').onclick=()=>{if(Date.now()-arm<4000){arm=0;$('quit').textContent='ออก';return home()}arm=Date.now();$('quit').textContent='กดอีกครั้งเพื่อออก';setTimeout(()=>{$('quit').textContent='ออก'},4000)};
+$('copy').onclick=async()=>{const n=S.r.filter((r,i)=>r.p===S.q[i].k).length;let m='คัดลอกแล้ว';try{await navigator.clipboard.writeText(`ฉันทำอนุกรม ก.พ. ระดับ${LV[S.lv][0]} ได้ ${n}/15 คะแนน มาลองแข่งกัน`)}catch{m='คัดลอกไม่ได้ในเบราว์เซอร์นี้'}$('copy').textContent=m;setTimeout(()=>{$('copy').textContent='คัดลอกคะแนนไปท้าเพื่อน'},2500)};
+addEventListener('keydown',e=>{if(S.v!=='quiz'||S.r[S.i])return;if(/^[1-4]$/.test(e.key)){S.sel=e.key-1;draw();$('c'+S.sel).focus()}else if(e.key==='Enter'&&S.sel!=null&&e.target.id!=='quit'){e.preventDefault();submit(false)}});
+setInterval(tick,250);document.addEventListener('visibilitychange',tick);
+const hot=window.claude?.hot,boot=d=>{if(d&&d.S)S=d.S;draw()};hot?.snapshot?.(()=>({S}));draw();hot?.ready?hot.ready(boot):boot(hot?.data);
+}</script></body></html>
